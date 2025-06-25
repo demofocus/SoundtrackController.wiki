@@ -122,7 +122,7 @@ SoundSystem:AddToPlaylist("PlaylistName", "rbxassetid://5555555555", 2) -- Inser
 # RemoveFromPlaylist(PlaylistName, Index)
 Removes a track from a playlist at the specified index.
 ```lua
-SoundSystem:RemoveFromPlaylist("PlaylistName, 3) -- Removes the third track in the playlist.
+SoundSystem:RemoveFromPlaylist("PlaylistName", 3) -- Removes the third track in the playlist.
 ``` 
 **Parameters:**
 - PlaylistName (string): Name of the Playlist
