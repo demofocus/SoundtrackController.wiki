@@ -50,7 +50,7 @@ Options (table, optional):
 # StopMusic()
 Stops the currently playing music track.
 ```lua
-SoundSystem:StopMusic() -- Fades out by default
+SoundSystem:StopMusic()
 ```
 
 # FadeOutMusic()
