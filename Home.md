@@ -8,7 +8,7 @@ A comprehensive object-orientated module for managing game soundtracks and audio
 - Volume Control with Smooth Transitions
 - Crossfading between tracks
 - Audio zones and ambient sounds
-- No repeat of the same song twice in a row
+- No repeats of the same song twice in a row
 
 # Usage Examples
 
