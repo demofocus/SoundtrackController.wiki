@@ -137,7 +137,7 @@ SoundSystem:PlayPlaylist("PlaylistName, 3) -- Start from the third track.
 ```
 **Parameters:**
 - PlaylistName (string): Name of playlist to play
-- StarterIndex (number, optional): The track index to start from, defaults to 1
+- StartIndex (number, optional): The track index to start from, defaults to 1
 
 # PlayPlaylistTrack()
 Internal function that plays the current track in the active playlist.
