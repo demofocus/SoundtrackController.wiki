@@ -24,7 +24,7 @@ local SoundSystem = SoundtrackController.new()
 
 # Music Controls
 **PlayMusic(SoundId, Options)**
-*Plays a music track with optional effects**
+Plays a music track with optional effects
 ```lua
 local Sound = SoundSystem:PlayMusic("rbxassetid://1234567890", {
     Volume = 0.5,
