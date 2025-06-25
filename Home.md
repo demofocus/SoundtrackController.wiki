@@ -21,7 +21,7 @@ local Soundtrack = SoundtrackController.new()
 ```lua
 Soundtrack:PlayMusic("rbxassetid://1234567891", {Volume = 0.5, Loop = true}) -- Loop and Volume options are optional
 ```
-## Create, Add to or play playlists
+## Create, add to or play playlists
 ```lua
 
 Soundtrack:CreatePlaylist("PlaylistName", {
