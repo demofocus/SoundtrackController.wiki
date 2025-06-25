@@ -9,19 +9,19 @@ A comprehensive object-orientated module for managing game soundtracks and audio
 - Crossfading between tracks
 - Audio zones and ambient sounds
 
-## Usage Examples
+# Usage Examples
 
-# Reference
+## Reference
 ```lua
 local SoundtrackController = require(ReplicatedStorage.SoundtrackController) -- Change with path to module.
 local Soundtrack = SoundtrackController.new()
 ```
 
-# Play background music / standalone tracks
+## Play background music / standalone tracks
 ```lua
 Soundtrack:PlayMusic("rbxassetid://1234567891", {Volume = 0.5, Loop = true}) -- Loop and Volume options are optional
 ```
-# Create, Add to or play playlists
+## Create, Add to or play playlists
 ```lua
 
 Soundtrack:CreatePlaylist("PlaylistName", {
@@ -38,7 +38,7 @@ Soundtrack:AddToPlaylist("PlaylistName", "rbxassetid://1234567893")
 Soundtrack:PlayPlaylist("PlaylistName")
 ```
 
-# Set volumes with smooth transitions
+## Set volumes with smooth transitions
 ```lua
 Soundtrack:SetMasterVolume(0.7, 2) -- 2s Fade
 Soundtrack:SetMusicVolume(0.5, 1)
