@@ -25,9 +25,9 @@ Soundtrack:PlayMusic("rbxassetid://1234567891", {Volume = 0.5, Loop = true}) -- 
 ```lua
 
 Soundtrack:CreatePlaylist("PlaylistName", {
-"rbxassetid://1234567890",
-"rbxassetid://1234567891",
-"rbxassetid://1234567892",
+ "rbxassetid://1234567890",
+ "rbxassetid://1234567891",
+ "rbxassetid://1234567892",
 }, {
      Shuffle = true,
      Repeat = true,
