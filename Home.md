@@ -279,7 +279,7 @@ end)
 # OnVolumeChanged
 Fires when any volume setting is changed.
 ```lua
-SoundSysem.OnVolumeChanged:Connect(function(VolumeType, NewValue)
+SoundSystem.OnVolumeChanged:Connect(function(VolumeType, NewValue)
  print(VolumeType, "Volume changed to", NewValue)
 end)
 ```
