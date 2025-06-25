@@ -21,9 +21,20 @@ local Soundtrack = SoundtrackController.new()
 ```lua
 Soundtrack:PlayMusic("rbxassetid://1234567891", {Volume = 0.5, Loop = true}) -- Loop and Volume options are optional
 ```
-- Add to or play playlists
+- Create, Add to or play playlists
 ```lua
-Soundtrack:AddToPlaylist("PlaylistName", "rbxassetid://1234567891")
+
+Soundtrack:CreatePlaylist("PlaylistName", {
+"rbxassetid://1234567890",
+"rbxassetid://1234567891",
+"rbxassetid://1234567892",
+}, {
+     Shuffle = true,
+     Repeat = true,
+     CrossFade = true
+})
+
+Soundtrack:AddToPlaylist("PlaylistName", "rbxassetid://1234567893")
 Soundtrack:PlayPlaylist("PlaylistName")
 ```
 
@@ -33,3 +44,4 @@ Soundtrack:SetMasterVolume(0.7, 2) -- 2s Fade
 Soundtrack:SetMusicVolume(0.5, 1)
 Soundtrack:SetSFXVolume(0.9)
 ```
+
