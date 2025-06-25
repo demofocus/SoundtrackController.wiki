@@ -85,7 +85,7 @@ Options (table, optional):
 - The new sound instance that was created
 
 # Playlist Management
-**CreatePlaylist(Name, Tracks, Settings)
+**CreatePlaylist(Name, Tracks, Settings)**
 Creates a new playlist with the specified tracks and settings.
 ```lua
 SoundSystem:CreatePlaylist("PlaylistName", {
