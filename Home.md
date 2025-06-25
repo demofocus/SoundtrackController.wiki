@@ -311,10 +311,10 @@ SoundSystem:CreatePlaylist("Gameplay", {
 })
 
 -- Start with main menu music
-soundSystem:PlayPlaylist("MainMenu")
+SoundSystem:PlayPlaylist("MainMenu")
 
 -- Add sound effects for common actions
 local function onPlayerJump()
-    soundSystem:PlaySFX("rbxassetid://6666666666")
+    SoundSystem:PlaySFX("rbxassetid://6666666666")
 end
 ```
