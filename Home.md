@@ -47,14 +47,17 @@ Options (table, optional):
 **Returns:**
 - The sound instance that was created
 
-# StopMusic(FadeOut)
+# StopMusic()
 Stops the currently playing music track.
 ```lua
 SoundSystem:StopMusic() -- Fades out by default
-SoundSystem:StopMusic(false) -- Stops immediately
 ```
-**Parameters:**
-- FadeOut (boolean, optional): Whether to fade out the track before stopping, defaults to true
+
+# FadeOutMusic()
+Fades out music, then stops.
+```lua
+SoundSystem:FadeOutMusic()
+```
 
 # PauseMusic()
 Pauses the currently playing music track.
