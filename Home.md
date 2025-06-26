@@ -168,6 +168,151 @@ SoundSystem:ShufflePlaylist("PlaylistName")
 **Parameters:**
 PlaylistName (string): Name of the playlist to shuffle
 
+# Ambient Sounds
+
+## PlayAmbientSound
+Plays an ambient sound with the given options.
+```lua
+function SoundtrackController:PlayAmbientSound(SoundId, Options)
+```
+
+**Parameters**
+- SoundId (string): The Roblox asset ID of the sound to play.
+**Options** (table, optional): Configuration options including:
+- Volume (number): Sound Volume (0-1). Default: self.AmbientVolume
+- Loop (boolean): Whether the sound should loop. Default: true.
+- PlaybackSpeed (number): Playback speed multiplier. Default: 1.
+- ReverbType (Enum.ReverbType): Adds reverb effect to the sound.
+
+**Returns:**
+- Table containing sound object and configuration.
+
+## StopAmbientSound(SoundId)
+Immediately stops an ambient sound with the specified ID.
+```lua
+function SoundtrackController:StopAmbientSound(SoundId)
+```
+
+**Parameters:**
+- SoundId (string): The ID of the ambient sound to stop.
+
+## FadeOutAmbientSound(SoundId, Duration)
+Gradually fades out ambient sound and then stops it.
+```lua
+SoundController:FadeOutAmbientSound(SoundId, Duration)
+```
+
+**Parameters:**
+- SoundId (string): The ID of the ambient sound to fade out.
+- Duration (number, optional): Fade-out duration in seconds. Default: self.FadeoutDuration
+
+**Returns:**
+
+- The TweenService tween object, or nil if the sound was not found.
+
+## StopAllAmbientSounds
+Immediately stops all currently playing ambient sounds.
+```lua
+SoundtrackController:StopAllAmbientSounds()
+```
+
+## FadeOutAllAmbientSounds(Duration)
+Gradually fades out all currently playing ambient sounds.
+```lua
+SoundtrackController:FadeOutAllAmbientSounds(Duration)
+```
+
+**Parameters:**
+- Duration (number, optional): Fade-Out duration in seconds. Default: self.FadeOutDuration.
+
+**Returns:**
+- Table of TweenService tween objects.
+
+## SetAmbientVolume(Volume, TweenDuration)
+Sets the volume level for all ambient sounds.
+```lua
+SoundController:SetAmbientVolume(0.7, 2) -- Set ambient volume to 70% over 2 seconds.
+```
+**Parameters:**
+- Volume (number): Volume level between 0 and 1.
+- TweenDuration (number, optional): Duration to tween to the new volume.
+
+# Audio Zones
+
+# CreateAudioZone(ZoneInfo)
+Creates a new audio zone with specified properties.
+
+```lua
+function SoundtrackController:CreateAudioZone(ZoneInfo)
+```
+
+**Parameters:**
+- ZoneInfo (table): Zone configuration with the following properties:
+- Id (string, required): Unique identifier for the zone.
+- Region (Instance, required): Part of region defining the zone's boundaries.
+- Priority (number): Zone priority for overlapping zones (higher wins). Default: 1.
+- Music (string): SoundId or playlist name to play in this zone.
+- MusicOptions (table): Options for zone music.
+- TransitionDuration (number): Time to transition audio when entering/exiting zone. Default: self.ZoneTransitionDuration.
+- IsPlaylist (boolean): Whether the music value references a playlist. Default: false.
+- PlaylistStartIndex (number): Starting track index if using a playlist. Default: 1.
+- IsDefault (boolean): If true, sets this as the default zone.
+
+**Returns:**
+- The created zone object.
+
+## RemoveAudioZone
+Removes an audio zone from the controller.
+```lua
+function SoundtrackController:RemoveAudioZone(ZoneId)
+```
+
+**Parameters:**
+- ZoneId (string): The ID of the zone to remove.
+
+## StartZoneTracking
+Begins tracking a player's position to determine which audio zones they are in.
+
+```lua
+function SoundtrackController:StartZoneTracking(Player)
+```
+
+**Parameters:**
+- Player (Player): The player to track.
+
+## StopZoneTracking
+Stops tracking player positions and disables all audio zones.
+```lua
+SoundtrackController:StopZoneTracking()
+```
+
+## SwitchToZone
+Manually switches to a specific audio zone.
+```lua
+function SoundtrackController:SwitchToZone(ZoneId)
+```
+
+**Parameters:**
+- ZoneId (string): The ID of the zone to switch to.
+
+## EnterZone
+Activates a zone's audio configuration. Usually called automatically by zone tracking.
+
+```lua
+function SoundtrackController:EnterZone(ZoneId)
+```
+**Parameters:**
+- ZoneId (string): The ID of the zone to enter.
+
+## ExitZone
+Deactivates a zone's audio configuration. Usually called automatically by zone tracking.
+```lua
+function SoundtrackController:ExitZone(ZoneId)
+```
+
+**Parameters:**
+- ZoneId (string): The ID of the zone to exit.
+
 # Sound Effects
 ## PlaySFX(SoundId, Options)
 Plays a sound effect with specified options.
