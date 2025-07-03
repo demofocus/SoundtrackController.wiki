@@ -136,7 +136,7 @@ Begins playing a playlist from the specified index.
 
 ```lua
 SoundSystem:PlayPlaylist("PlaylistName") -- Start from the beginning
-SoundSystem:PlayPlaylist("PlaylistName, 3) -- Start from the third track.
+SoundSystem:PlayPlaylist("PlaylistName", 3) -- Start from the third track.
 ```
 **Parameters:**
 - PlaylistName (string): Name of playlist to play
